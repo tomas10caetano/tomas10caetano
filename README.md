@@ -1,28 +1,19 @@
-# About Me & Interests
+# Hi, I’m Tomás Caetano
 
-Hi, I'm Tomás Caetano, a 3rd-year Engineering Physics student at the University of Porto and a Quantum Computing Enthusiast.
+I’m a Physics MSc student at RWTH Aachen University, specializing in Quantum Technologies. I studied Engineering Physics at the University of Porto and am particularly interested in quantum algorithms, combinatorial optimization, and how noise changes the results we get from quantum circuits.
 
-## Current Projects
-  
-I am currently developing a comparison between classic QAOA vs Iterative-alpha PCE on quantum noisy hardware.
+## Selected projects
 
-During my time at the Jülich Supercomputing Center, I developed a technical a mini-paper on Surface Codes, analyzing their implementation and threshold properties.
+- **Quantum optimization for Max-Cut.** I built a Python and Qiskit pipeline to benchmark Iterative-Alpha Pauli Correlation Encoding against standard PCE and QAOA. I compared ideal simulations with simulations using noise models derived from an IBM Quantum backend and analyzed how shot noise affected sign stability and cut quality.
+- **Neutral-atom quantum computing.** At the JUNIQ–EPIQ Summer School in Jülich, I worked on a team project that used Rydberg interactions and adiabatic evolution to tackle Max-Cut.
+- **Experimental BB84.** I implemented BB84 on a Thorlabs optical setup, automated motorized components, and processed photodiode signals to estimate the quantum bit error rate in real time.
+- **Surface codes.** I wrote a short technical report exploring how surface codes are implemented and what their error thresholds tell us.
 
-## Future Goals
-  
-I am eager to engage in more collaborative opportunities, hackathons, and research internships. My next step is to pursue a Master's degree in Quantum Information Science and Technology to further specialize in quantum simulation and quantum error correction. My ultimate goal is to be able to contribute to the quantum computing industry.
+## What I’m looking for
 
-## Offline
-  
-When I'm not studying, you can find me staying active at the gym or on the football pitch - one of my biggest passions.
+I’m interested in remote internships and research collaborations in quantum algorithms, optimization, or scientific software. I enjoy taking a method from a paper, implementing it, and figuring out which results hold up under testing.
 
-## Let's Connect
-Feel free to discuss quantum simulation, error mitigation, or football!
+Outside physics, you’ll usually find me at the gym or on a football pitch.
 
-- [LinkedIn](https://www.linkedin.com/in/tomás-caetano-37282a2b3)
-- Email: tomascaetano2004@gmail.com
-
-
-
-
+[Get in touch by email](mailto:tomascaetano2004@gmail.com)
 
